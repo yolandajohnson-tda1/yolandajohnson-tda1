@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+- 😄 Pronouns: Giga/Chad
 <!--
 **yolandajohnson-tda1/yolandajohnson-tda1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
